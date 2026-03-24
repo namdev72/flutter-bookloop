@@ -1,0 +1,104 @@
+# =========================================
+# Flutter / Dart
+# =========================================
+
+# Flutter tooling
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.pub-cache/
+.pub/
+
+# Build outputs
+/build/
+/ios/Flutter/Flutter.framework/
+/ios/Flutter/Flutter.podspec
+/ios/Pods/
+/ios/Podfile.lock
+/ios/Runner.xcworkspace/
+/ios/Runner/GeneratedPluginRegistrant.*
+/android/app/build/
+/android/build/
+**/build/
+
+# Generated plugin registrant (rarely checked in if from template)
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# iOS generated files and caches
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+**/*.moved-aside
+**/*~
+**/ios/Flutter/.last_build_id
+
+# Firebase config (sensitive)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Secrets and environment variables
+.env
+*.env
+key.properties
+
+# Coverage
+coverage/
+
+# Misc
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs/Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Android Studio
+local.properties
+
+# Flutter build/cache helper
+pubspec.lock
+
+# JVM / Gradle
+.gradle/
+**/gradle-wrapper.jar
+**/.gradle/
+
+# Generated plugins and host app references
+**/Generated.xcconfig
+**/generated_plugin_registrant.dart
+**/GeneratedPluginRegistrant.*
+
+# Optional: test and coverage artifacts
+test_*.log
+**/coverage/
+
+# macOS dev files
+*.xcworkspace
+
+# remove additional directories
+**/doc/api/
+
+# keep the repository clean
+node_modules/
+**/.expo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# various
+buildlog/
+.svn/
+.swiftpm/
+.history/
+
